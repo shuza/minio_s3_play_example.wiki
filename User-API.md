@@ -1,6 +1,3 @@
-# User API
-You will find here user api request and response for create user, log in.
-
 ## Create User
 
 #### Request
