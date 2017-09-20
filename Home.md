@@ -2,6 +2,6 @@
 
 - [Configuration]()
 - [Endpoints]()
-- [User API]()
+- [User API](https://github.com/shuza/minio_s3_play_example/wiki/User-API)
 - [Bucket API]()
 - [Object API]()
